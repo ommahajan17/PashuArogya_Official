@@ -1,0 +1,6 @@
+{
+  "cmake.sourceDirectory": "F:/PashuArogya_Development/pashuarogya_mobile_app/linux",
+  "cmake.autoDetectSourceDirectory": false,
+  "java.configuration.updateBuildConfiguration": "interactive",
+  "cmake.ignoreCMakeListsMissing": true
+}

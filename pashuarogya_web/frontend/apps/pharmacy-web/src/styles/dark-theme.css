@@ -1,0 +1,1540 @@
+/* PashuArogya Dark Theme Overrides ([data-theme='dark']) */
+
+[data-theme='dark'] body {
+  background-color: var(--pa-bg-page);
+  color: var(--pa-text-main);
+}
+
+/* Sidebar */
+[data-theme='dark'] .pharmacy-sidebar {
+  background-color: #09150f;
+  border-right: 1px solid #1a3023;
+}
+
+[data-theme='dark'] .sidebar-store-card {
+  background-color: rgba(255, 255, 255, 0.04);
+  border-color: rgba(134, 239, 172, 0.16);
+}
+
+/* Topbar, Search, Theme Toggle, Bell, Profile Dropdown */
+[data-theme='dark'] .pharmacy-topbar {
+  background-color: var(--pa-surface);
+  border-bottom-color: var(--pa-border);
+}
+
+[data-theme='dark'] .topbar-search-input {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .topbar-search-input:focus {
+  background-color: #16261d;
+  border-color: var(--pa-secondary);
+}
+
+[data-theme='dark'] .topbar-theme-icon-btn,
+[data-theme='dark'] .topbar-bell-btn,
+[data-theme='dark'] .topbar-profile-btn {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .topbar-theme-icon-btn:hover,
+[data-theme='dark'] .topbar-bell-btn:hover,
+[data-theme='dark'] .topbar-profile-btn:hover {
+  background-color: #1d3226;
+  border-color: #348a62;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .topbar-bell-badge {
+  border-color: var(--pa-surface);
+}
+
+[data-theme='dark'] .topbar-avatar-status {
+  border-color: var(--pa-surface);
+}
+
+[data-theme='dark'] .topbar-profile-name,
+[data-theme='dark'] .topbar-dropdown-name,
+[data-theme='dark'] .topbar-profile-chevron.is-open {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .topbar-profile-role,
+[data-theme='dark'] .topbar-dropdown-role,
+[data-theme='dark'] .topbar-profile-chevron {
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .topbar-dropdown-menu {
+  background-color: #14221b;
+  border-color: #284234;
+  box-shadow: var(--shadow-dropdown);
+}
+
+[data-theme='dark'] .topbar-dropdown-header {
+  background-color: #192b22;
+  border-color: #253d30;
+}
+
+[data-theme='dark'] .topbar-dropdown-item {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .topbar-dropdown-item:hover {
+  background-color: #1c3427;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .topbar-dropdown-item-icon {
+  background-color: #1a3527;
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .topbar-dropdown-divider {
+  background-color: var(--pa-border);
+}
+
+[data-theme='dark'] .topbar-dropdown-item.is-danger {
+  color: #fca5a5;
+}
+
+[data-theme='dark'] .topbar-dropdown-item.is-danger:hover {
+  background-color: rgba(239, 68, 68, 0.16);
+  color: #fecaca;
+}
+
+[data-theme='dark'] .topbar-dropdown-item-icon.is-danger {
+  background-color: rgba(239, 68, 68, 0.2);
+  color: #fca5a5;
+}
+
+/* Dashboard Headers, Cards, Banners, Quick Actions, Charts */
+[data-theme='dark'] .dashboard-title,
+[data-theme='dark'] .dash-card-title,
+[data-theme='dark'] .dash-hero-title,
+[data-theme='dark'] .donut-center-value,
+[data-theme='dark'] .analytics-bar-label,
+[data-theme='dark'] .analytics-bar-value,
+[data-theme='dark'] .activity-col-count,
+[data-theme='dark'] .quick-action-title {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .dashboard-subtitle,
+[data-theme='dark'] .dash-hero-desc,
+[data-theme='dark'] .donut-center-label,
+[data-theme='dark'] .quick-action-sub,
+[data-theme='dark'] .activity-col-label {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .dash-card,
+[data-theme='dark'] .medicines-toolbar-card,
+[data-theme='dark'] .modal-card,
+[data-theme='dark'] .modal-card-lg,
+[data-theme='dark'] .rx-stepper-card,
+[data-theme='dark'] .rx-patient-card,
+[data-theme='dark'] .settings-nav-card,
+[data-theme='dark'] .profile-overview-card {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .dash-card-icon {
+  background-color: var(--pa-surface-tint);
+  color: var(--pa-primary-ink);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .dash-card-link {
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .dash-card-link:hover {
+  color: #bbf7d0;
+}
+
+[data-theme='dark'] .dash-hero-banner {
+  background: linear-gradient(135deg, #102419 0%, #152e20 100%);
+  border-color: #254735;
+}
+
+[data-theme='dark'] .dash-hero-badge {
+  background-color: #193b29;
+  color: #a7f3d0;
+  border: 1px solid #2b5b41;
+}
+
+[data-theme='dark'] .quick-action-card {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .quick-action-card:hover {
+  background-color: #1a2d23;
+  border-color: #348a62;
+}
+
+[data-theme='dark'] .quick-action-icon {
+  background-color: #193b29;
+  color: #86efac;
+}
+
+[data-theme='dark'] .analytics-bar-row {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .analytics-bar-row:hover {
+  background-color: #182c21;
+  border-color: #348a62;
+}
+
+[data-theme='dark'] .analytics-bar-track,
+[data-theme='dark'] .activity-col-track,
+[data-theme='dark'] .rx-card-stock-track {
+  background-color: #1d3126;
+}
+
+[data-theme='dark'] .stock-legend-item {
+  border-color: var(--pa-border-subtle);
+}
+
+[data-theme='dark'] .stock-legend-label {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .stock-legend-pct {
+  color: var(--pa-text-muted);
+}
+
+/* Tables, Empty States, Buttons & Forms */
+[data-theme='dark'] .pharmacy-table th {
+  background-color: var(--pa-surface-muted);
+  color: var(--pa-text-secondary);
+  border-bottom-color: var(--pa-border);
+}
+
+[data-theme='dark'] .pharmacy-table td {
+  color: var(--pa-text-main);
+  border-bottom-color: var(--pa-border-subtle);
+}
+
+[data-theme='dark'] .pharmacy-table tbody tr:hover {
+  background-color: var(--pa-surface-soft);
+}
+
+[data-theme='dark'] .table-empty-state {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .table-empty-title {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .btn-primary {
+  background-color: #216143;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .btn-primary:hover:not(:disabled) {
+  background-color: #2b7b55;
+}
+
+[data-theme='dark'] .btn-secondary {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .btn-secondary:hover:not(:disabled) {
+  background-color: #203428;
+  border-color: #348a62;
+}
+
+[data-theme='dark'] .btn-action-view {
+  background-color: #193626;
+  border-color: #2b583f;
+  color: #a7f3d0;
+}
+
+[data-theme='dark'] .btn-action-view:hover {
+  background-color: #214933;
+  border-color: #3a7554;
+}
+
+[data-theme='dark'] .btn-action-edit {
+  background-color: #1d2833;
+  border-color: #334659;
+  color: #e2e8f0;
+}
+
+[data-theme='dark'] .btn-action-edit:hover {
+  background-color: #273645;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .btn-action-archive {
+  background-color: rgba(239, 68, 68, 0.14);
+  border-color: rgba(248, 113, 113, 0.35);
+  color: #fca5a5;
+}
+
+[data-theme='dark'] .btn-action-restore {
+  background-color: #143321;
+  border-color: #255c3c;
+  color: #86efac;
+}
+
+[data-theme='dark'] .form-input,
+[data-theme='dark'] .form-select,
+[data-theme='dark'] .themed-select-trigger {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-main);
+  color-scheme: dark;
+}
+
+[data-theme='dark'] .form-input::placeholder {
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .themed-select-trigger:hover {
+  background-color: #1c2e24;
+  border-color: #348a62;
+}
+
+[data-theme='dark'] .themed-dropdown-menu {
+  background-color: #14221b;
+  border-color: #2b4737;
+  box-shadow: var(--shadow-dropdown);
+}
+
+[data-theme='dark'] .themed-dropdown-option {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .themed-dropdown-option:hover,
+[data-theme='dark'] .themed-dropdown-option.is-highlighted {
+  background-color: #1d3327;
+}
+
+[data-theme='dark'] .themed-dropdown-option.is-selected {
+  background-color: #214633;
+  color: #86efac;
+}
+
+[data-theme='dark'] .themed-dropdown-empty,
+[data-theme='dark'] .themed-select-placeholder {
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .form-label,
+[data-theme='dark'] .form-label-row {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .form-label-icon,
+[data-theme='dark'] .input-leading-icon,
+[data-theme='dark'] .themed-select-caret,
+[data-theme='dark'] .themed-combobox-toggle {
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .modal-title-badge {
+  background-color: #193626;
+  border-color: #2b583f;
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .modal-close-corner {
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .modal-close-corner:hover {
+  background-color: #1e3528;
+  color: var(--pa-primary-ink);
+}
+
+/* Segmented Tabs, Status Filters & Stock Selector */
+[data-theme='dark'] .catalogue-tabs {
+  background-color: var(--pa-surface-muted);
+  border: 1px solid var(--pa-border);
+}
+
+[data-theme='dark'] .catalogue-tab-btn {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .catalogue-tab-btn.is-active {
+  background-color: #214e38;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .catalogue-tab-badge {
+  background-color: rgba(255, 255, 255, 0.12);
+  color: #e5f5eb;
+}
+
+[data-theme='dark'] .inquiry-status-tab {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inquiry-status-tab:hover {
+  background-color: #1c3126;
+  border-color: #348a62;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .inquiry-status-tab.is-active {
+  background-color: #216143;
+  border-color: #2e8b5e;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .stock-alert-banner {
+  background-color: #281e0d;
+  border-color: #5c4318;
+  color: #fde68a;
+}
+
+[data-theme='dark'] .toast-feedback {
+  background-color: #133321;
+  border-color: #276342;
+  color: #bbf7d0;
+}
+
+[data-theme='dark'] .status-disclaimer,
+[data-theme='dark'] .demo-inline-banner {
+  background-color: #14251c;
+  border-color: #254333;
+  color: var(--pa-text-secondary);
+}
+
+/* Medicines & Inventory Cards & Detail Views */
+[data-theme='dark'] .medicine-card,
+[data-theme='dark'] .inquiry-card {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .medicine-card:hover,
+[data-theme='dark'] .inquiry-card--interactive:hover {
+  border-color: #3a8b64;
+}
+
+[data-theme='dark'] .medicine-card-media {
+  background-color: #edf3ee;
+  border-bottom-color: var(--pa-border);
+}
+
+[data-theme='dark'] .medicine-card-form-pill {
+  background-color: rgba(17, 29, 23, 0.9);
+  border-color: #2e5942;
+  color: #a7f3d0;
+}
+
+[data-theme='dark'] .medicine-card-title {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .medicine-card-generic {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .medicine-card-spec-pill {
+  background-color: #1a3125;
+  color: #86efac;
+}
+
+[data-theme='dark'] .medicine-card-strength-pill {
+  background-color: #19272d;
+  border-color: #2b3f47;
+  color: #d6e4eb;
+}
+
+[data-theme='dark'] .medicine-card-footer,
+[data-theme='dark'] .inventory-quick-bar,
+[data-theme='dark'] .inquiry-card-top,
+[data-theme='dark'] .inquiry-card-footer {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border-subtle);
+}
+
+[data-theme='dark'] .medicine-card-price-val {
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .medicine-card-price-unit,
+[data-theme='dark'] .medicine-card-price-empty {
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .inventory-card-updated {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inventory-quick-btn {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inventory-quick-btn:hover {
+  background-color: #203429;
+  border-color: #348a62;
+}
+
+[data-theme='dark'] .inventory-quick-btn.is-in.is-active {
+  background-color: var(--status-instock-bg);
+  border-color: #276342;
+  color: var(--status-instock-fg);
+}
+
+[data-theme='dark'] .inventory-quick-btn.is-low.is-active {
+  background-color: var(--status-lowstock-bg);
+  border-color: #6b4b16;
+  color: var(--status-lowstock-fg);
+}
+
+[data-theme='dark'] .inventory-quick-btn.is-out.is-active {
+  background-color: var(--status-outstock-bg);
+  border-color: #78272e;
+  color: var(--status-outstock-fg);
+}
+
+[data-theme='dark'] .expiry-filter-pill {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .expiry-filter-pill.is-active {
+  background-color: #214e38;
+  border-color: #348a62;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .med-full-topbar,
+[data-theme='dark'] .med-full-photo-card,
+[data-theme='dark'] .med-full-header-card,
+[data-theme='dark'] .med-full-specs-card,
+[data-theme='dark'] .med-full-desc-card,
+[data-theme='dark'] .med-detail-spec-card,
+[data-theme='dark'] .med-detail-hero,
+[data-theme='dark'] .med-detail-desc-box {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .med-full-photo-stage,
+[data-theme='dark'] .inquiry-card-thumb,
+[data-theme='dark'] .inquiry-detail-med-img,
+[data-theme='dark'] .dash-table-thumb {
+  background-color: #eef3ef;
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .med-full-title,
+[data-theme='dark'] .med-detail-title,
+[data-theme='dark'] .med-full-price-val,
+[data-theme='dark'] .med-full-spec-val,
+[data-theme='dark'] .med-detail-spec-val,
+[data-theme='dark'] .med-full-section-title,
+[data-theme='dark'] .med-full-fact-row strong {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .med-full-subtitle,
+[data-theme='dark'] .med-full-breadcrumb,
+[data-theme='dark'] .med-full-spec-label,
+[data-theme='dark'] .med-detail-spec-label,
+[data-theme='dark'] .med-full-desc-text,
+[data-theme='dark'] .med-full-fact-label {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .med-full-price-band {
+  background-color: var(--pa-surface-tint);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .med-full-spec-row {
+  border-bottom-color: var(--pa-border-subtle);
+}
+
+/* Farmer Requests & Full Details/Delivery Page */
+[data-theme='dark'] .inquiry-card-id,
+[data-theme='dark'] .inquiry-card-med-name,
+[data-theme='dark'] .inquiry-card-med-sub,
+[data-theme='dark'] .inquiry-detail-med-title,
+[data-theme='dark'] .inquiry-field-label {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .inquiry-card-med,
+[data-theme='dark'] .inquiry-detail-med-hero {
+  background: linear-gradient(135deg, #15281e 0%, #193124 100%);
+  border-color: #274736;
+}
+
+[data-theme='dark'] .inquiry-farmer-strip,
+[data-theme='dark'] .inquiry-delivery-box {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .inquiry-farmer-name {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .inquiry-farmer-location,
+[data-theme='dark'] .inquiry-sub-label,
+[data-theme='dark'] .inquiry-detail-med-sub {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inquiry-time-chip,
+[data-theme='dark'] .inquiry-quick-reply-chip {
+  background-color: #193626;
+  border-color: #2b583f;
+  color: #a7f3d0;
+}
+
+[data-theme='dark'] .inquiry-quick-reply-chip:hover {
+  background-color: #214933;
+  border-color: #3b7755;
+}
+
+[data-theme='dark'] .inquiry-fulfillment-pill {
+  background-color: #182947;
+  border-color: #2c4b80;
+  color: #bfdbfe;
+}
+
+[data-theme='dark'] .inquiry-note-box {
+  background-color: #14211a;
+  border-color: var(--pa-border);
+  border-left-color: #34a06c;
+}
+
+[data-theme='dark'] .inquiry-note-preview {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .inquiry-method-btn {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inquiry-method-btn:hover {
+  background-color: #1e3328;
+  border-color: #348a62;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .inquiry-method-btn.is-active {
+  background-color: #1b4430;
+  border-color: #4ade80;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .inquiry-stage-pill {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inquiry-stage-pill.is-active {
+  background-color: #216143;
+  border-color: #348a62;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .inquiry-saved-summary {
+  background-color: #132c1f;
+  border-color: #27593e;
+}
+
+[data-theme='dark'] .inquiry-saved-summary-meta {
+  border-top-color: #244f38;
+  color: var(--pa-text-secondary);
+}
+
+/* Vet Prescriptions Cards & Details Page */
+[data-theme='dark'] .rx-card-doctor-banner {
+  background: linear-gradient(135deg, #15281e 0%, #193124 100%);
+  border-color: #274736;
+}
+
+[data-theme='dark'] .rx-card-icon-badge {
+  background-color: #111d17;
+  border-color: #2d5540;
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .rx-card-vet-name,
+[data-theme='dark'] .rx-card-meta-val,
+[data-theme='dark'] .rx-patient-name,
+[data-theme='dark'] .rx-patient-species,
+[data-theme='dark'] .rx-med-item-name,
+[data-theme='dark'] .rx-clean-kv-val,
+[data-theme='dark'] .rx-stock-num {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .rx-card-vet-sub,
+[data-theme='dark'] .rx-card-meta-label,
+[data-theme='dark'] .rx-card-meta-sub,
+[data-theme='dark'] .rx-patient-sub,
+[data-theme='dark'] .rx-clean-kv-key,
+[data-theme='dark'] .rx-med-item-dosage,
+[data-theme='dark'] .rx-card-stock-top {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .rx-card-meta-box,
+[data-theme='dark'] .rx-card-stock-meter,
+[data-theme='dark'] .rx-med-item-row,
+[data-theme='dark'] .rx-diagnosis-pill {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .rx-card-date-chip,
+[data-theme='dark'] .rx-doc-type-pill,
+[data-theme='dark'] .rx-prescribed-qty-pill {
+  background-color: #193626;
+  border-color: #2b583f;
+  color: #a7f3d0;
+}
+
+[data-theme='dark'] .rx-clean-kv-list,
+[data-theme='dark'] .rx-clean-kv-row,
+[data-theme='dark'] .rx-med-item-bottom {
+  border-color: var(--pa-border-subtle);
+}
+
+[data-theme='dark'] .rx-step-node {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .rx-step-node.is-done {
+  background-color: #153523;
+  border-color: #296543;
+  color: #a7f3d0;
+}
+
+[data-theme='dark'] .rx-step-node.is-active {
+  background-color: #2e2410;
+  border-color: #6b4f1d;
+  color: #fde68a;
+}
+
+/* Notifications Right-Slide Center & Calendar */
+[data-theme='dark'] .notif-slide-card {
+  background-color: rgba(17, 29, 23, 0.96);
+  border-color: #284234;
+}
+
+[data-theme='dark'] .notif-slide-title {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .notif-unread-pill {
+  background-color: #193626;
+  color: #a7f3d0;
+}
+
+[data-theme='dark'] .notif-icon-toggle,
+[data-theme='dark'] .notif-close-btn,
+[data-theme='dark'] .notif-clear-btn {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .notif-icon-toggle.is-active {
+  background-color: #216143;
+  border-color: #348a62;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .notif-dnd-banner {
+  background-color: #16291f;
+  border-color: #274a37;
+}
+
+[data-theme='dark'] .notif-slide-item {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .notif-slide-item.is-unread {
+  background: linear-gradient(135deg, #162c20 0%, #193325 100%);
+  border-color: #2c5c42;
+}
+
+[data-theme='dark'] .notif-slide-footer {
+  background-color: var(--pa-surface-soft);
+  border-top-color: var(--pa-border-subtle);
+}
+
+[data-theme='dark'] .notif-calendar-day {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .notif-calendar-day.is-muted {
+  color: #557061;
+}
+
+/* Settings, Profile, Help & Support */
+[data-theme='dark'] .settings-nav-btn {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .settings-nav-btn:hover {
+  background-color: var(--pa-surface-muted);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .settings-nav-btn.is-active {
+  background-color: #193827;
+  color: #86efac;
+}
+
+[data-theme='dark'] .help-search-card,
+[data-theme='dark'] .help-category-card,
+[data-theme='dark'] .support-ticket-card,
+[data-theme='dark'] .profile-doc-card,
+[data-theme='dark'] .drawer-info-card {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .help-category-card.is-selected {
+  background-color: #163022;
+  border-color: #348a62;
+}
+
+/* Status Chips Dark Mode */
+[data-theme='dark'] .status-chip.rx-chip--pending,
+[data-theme='dark'] .status-chip.rx-chip--partial {
+  background-color: #36250f;
+  color: #fde68a;
+  border-color: #6b4b1a;
+}
+
+[data-theme='dark'] .status-chip.rx-chip--accepted {
+  background-color: #123432;
+  color: #99f6e4;
+  border-color: #215e5a;
+}
+
+[data-theme='dark'] .status-chip.rx-chip--ready {
+  background-color: #172747;
+  color: #bfdbfe;
+  border-color: #28457d;
+}
+
+[data-theme='dark'] .status-chip.rx-chip--dispensed {
+  background-color: #133321;
+  color: #86efac;
+  border-color: #25613f;
+}
+
+[data-theme='dark'] .status-chip.rx-chip--rejected {
+  background-color: #39161a;
+  color: #fca5a5;
+  border-color: #70242d;
+}
+
+[data-theme='dark'] .verification-pill.is-verified {
+  background-color: #133321;
+  color: #86efac;
+  border-color: #25613f;
+}
+
+[data-theme='dark'] .verification-pill.is-pending {
+  background-color: #36250f;
+  color: #fde68a;
+  border-color: #6b4b1a;
+}
+
+[data-theme='dark'] .verification-pill.is-rejected {
+  background-color: #39161a;
+  color: #fca5a5;
+  border-color: #70242d;
+}
+
+/* Pharmacy Profile */
+[data-theme='dark'] .profile-overview-banner {
+  background: linear-gradient(135deg, #13281d 0%, #193627 100%);
+  border-bottom-color: #274a37;
+}
+
+[data-theme='dark'] .profile-overview-name {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .profile-overview-strip {
+  background-color: var(--pa-surface);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .profile-field-item {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border-subtle);
+}
+
+[data-theme='dark'] .profile-doc-card {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .profile-doc-icon {
+  background-color: var(--pa-surface-tint);
+  color: var(--pa-primary-ink);
+}
+
+/* Location & Hours + Interactive Map */
+[data-theme='dark'] .map-config-box,
+[data-theme='dark'] .map-live-wrapper {
+  background-color: var(--pa-surface-soft);
+  border-color: #274a37;
+}
+
+[data-theme='dark'] .map-live-toolbar {
+  background-color: #16291f;
+  border-bottom-color: var(--pa-border);
+}
+
+[data-theme='dark'] .map-live-coords-pill {
+  background-color: var(--pa-surface);
+  border-color: #2d5540;
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .map-live-frame-wrap {
+  background-color: #16291f;
+}
+
+[data-theme='dark'] .schedule-row,
+[data-theme='dark'] .closure-toggle-box {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .schedule-row.is-closed {
+  background-color: #141d24;
+  border-color: #24333d;
+}
+
+[data-theme='dark'] .closure-toggle-box.is-active {
+  background-color: #2b2110;
+  border-color: #6b4b1a;
+}
+
+/* Notifications Page */
+[data-theme='dark'] .notification-row {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .notification-row:hover {
+  background-color: #182b21;
+}
+
+[data-theme='dark'] .notification-row.is-unread {
+  background-color: #142b1e;
+  border-color: #29593e;
+  border-left-color: #4ade80;
+}
+
+[data-theme='dark'] .notification-icon-box {
+  background-color: var(--pa-surface-tint);
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .notification-icon-box.is-inventory {
+  background-color: #36250e;
+  color: #fde68a;
+}
+
+[data-theme='dark'] .notification-icon-box.is-inquiry {
+  background-color: #1d2247;
+  color: #c7d2fe;
+}
+
+[data-theme='dark'] .notification-icon-box.is-verification {
+  background-color: #133321;
+  color: #86efac;
+}
+
+[data-theme='dark'] .notification-icon-box.is-system {
+  background-color: #1e293b;
+  color: #cbd5e1;
+}
+
+/* Settings */
+[data-theme='dark'] .settings-toggle-row {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .settings-toggle-row.is-disabled {
+  background-color: #141d24;
+}
+
+[data-theme='dark'] .settings-switch-track {
+  background-color: #2c3f34;
+}
+
+[data-theme='dark'] .settings-switch-track.is-on {
+  background-color: #2e8b5e;
+}
+
+[data-theme='dark'] .password-strength-track,
+[data-theme='dark'] .help-progress-track {
+  background-color: #203328;
+}
+
+/* Help & Support */
+[data-theme='dark'] .help-search-card {
+  background: linear-gradient(135deg, #13281d 0%, #173022 100%);
+  border-color: #274c37;
+}
+
+[data-theme='dark'] .help-category-card:hover {
+  background-color: #192d22;
+  border-color: #348a62;
+}
+
+[data-theme='dark'] .help-category-icon {
+  background-color: var(--pa-surface-tint);
+  color: var(--pa-primary-ink);
+}
+
+[data-theme='dark'] .help-category-card.is-selected .help-category-icon,
+[data-theme='dark'] .help-step-num {
+  background-color: #214e38;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .faq-item,
+[data-theme='dark'] .faq-trigger {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .faq-trigger:hover {
+  background-color: var(--pa-surface-soft);
+}
+
+[data-theme='dark'] .faq-answer {
+  background-color: var(--pa-surface-soft);
+  border-top-color: var(--pa-border-subtle);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .help-topic-chip,
+[data-theme='dark'] .faq-pill {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .help-topic-chip:hover,
+[data-theme='dark'] .faq-pill:hover {
+  background-color: #1e372a;
+  border-color: #348a62;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .help-topic-chip.is-active,
+[data-theme='dark'] .faq-pill.is-active {
+  background-color: #216143;
+  border-color: #2e8b5e;
+  color: #ffffff;
+}
+
+[data-theme='dark'] .help-step-btn {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border-subtle);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .help-step-btn:hover {
+  background-color: #192d22;
+  border-color: #348a62;
+}
+
+[data-theme='dark'] .help-step-btn.is-done {
+  background-color: #133321;
+  border-color: #276342;
+  color: #86efac;
+}
+
+.inquiry-quick-reply-chip.is-suggested {
+  border-color: #2d6a4f;
+  background-color: #dcf1e3;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .inquiry-quick-reply-chip.is-suggested {
+  border-color: #4ade80;
+  background-color: #214e38;
+  color: #ecfdf5;
+}
+
+.inquiry-resolve-btn {
+  background-color: #ecf8f0;
+  border-color: #9ed4b1;
+  color: #14532d;
+  font-weight: 700;
+}
+
+[data-theme='dark'] .inquiry-resolve-btn {
+  background-color: #143624;
+  border-color: #2c6e4b;
+  color: #86efac;
+}
+
+[data-theme='dark'] .inquiry-resolve-btn:hover {
+  background-color: #1a472f;
+}
+
+[data-theme='dark'] .inquiry-card.is-pending .inquiry-card-top {
+  background-color: #29200e;
+  border-bottom-color: #5c4318;
+}
+
+[data-theme='dark'] .inquiry-card.is-responded .inquiry-card-top {
+  background-color: #11233c;
+  border-bottom-color: #284b7e;
+}
+
+[data-theme='dark'] .inquiry-card.is-resolved .inquiry-card-top {
+  background-color: #122c1f;
+  border-bottom-color: #285c42;
+}
+
+[data-theme='dark'] .inquiry-card-med {
+  background: linear-gradient(135deg, #13281d 0%, #173225 100%);
+  border-color: #2a5a3f;
+}
+
+[data-theme='dark'] .inquiry-farmer-strip {
+  background-color: #112237;
+  border-color: #24456c;
+}
+
+[data-theme='dark'] .inquiry-section-medicine {
+  background: linear-gradient(160deg, #11261b 0%, #152e22 100%);
+  border-color: #285a40;
+}
+
+[data-theme='dark'] .inquiry-section-farmer {
+  background: linear-gradient(160deg, #101f36 0%, #142642 100%);
+  border-color: #274878;
+}
+
+[data-theme='dark'] .inquiry-section-response {
+  background: linear-gradient(160deg, #1a1833 0%, #1f1d3b 100%);
+  border-color: #3a346b;
+}
+
+[data-theme='dark'] .rx-slip-section-card {
+  background: linear-gradient(160deg, #271f11 0%, #2b2213 100%);
+  border-color: #5c461b;
+}
+
+[data-theme='dark'] .rx-icon-amber {
+  background-color: #3d2c0f;
+  color: #fcd34d;
+  border-color: #70501b;
+}
+
+[data-theme='dark'] .inquiry-icon-mint {
+  background-color: #143d29;
+  color: #86efac;
+  border-color: #2d734e;
+}
+
+[data-theme='dark'] .inquiry-icon-sky {
+  background-color: #173156;
+  color: #93c5fd;
+  border-color: #2e5994;
+}
+
+[data-theme='dark'] .inquiry-icon-violet {
+  background-color: #2c2459;
+  color: #c4b5fd;
+  border-color: #4f4098;
+}
+
+[data-theme='dark'] .inquiry-kv-surface {
+  background-color: rgba(15, 29, 22, 0.72);
+  border-color: #28563c;
+}
+
+[data-theme='dark'] .inquiry-section-farmer .inquiry-kv-surface {
+  background-color: rgba(13, 24, 42, 0.72);
+  border-color: #274878;
+}
+
+[data-theme='dark'] .inquiry-farmer-message-box {
+  background-color: #132847;
+  border-color: #2b548f;
+  border-left-color: #60a5fa;
+}
+
+[data-theme='dark'] .inquiry-farmer-message-label {
+  color: #93c5fd;
+}
+
+[data-theme='dark'] .inquiry-farmer-message-text {
+  color: #dbeafe;
+}
+
+[data-theme='dark'] .inquiry-availability-btn.is-available {
+  background-color: #122d1f;
+  border-color: #245c3f;
+  color: #86efac;
+}
+
+[data-theme='dark'] .inquiry-availability-btn.is-limited {
+  background-color: #2d200b;
+  border-color: #634717;
+  color: #fcd34d;
+}
+
+[data-theme='dark'] .inquiry-availability-btn.is-unavailable {
+  background-color: #311216;
+  border-color: #702229;
+  color: #fca5a5;
+}
+
+[data-theme='dark'] .inquiry-availability-icon {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme='dark'] .inquiry-reply-box {
+  background-color: var(--pa-surface);
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .inquiry-saved-summary {
+  background-color: #112c1e;
+  border-color: #276342;
+}
+
+[data-theme='dark'] .inquiry-saved-summary-title {
+  color: #86efac;
+}
+
+[data-theme='dark'] .inquiry-saved-summary-text,
+[data-theme='dark'] .inquiry-manual-med-name {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .inquiry-autosync-badge {
+  background-color: #2b2256;
+  border-color: #4f4098;
+  color: #ddd6fe;
+}
+
+[data-theme='dark'] .inquiry-live-count-pill.is-in,
+[data-theme='dark'] .inquiry-mode-pill.is-auto {
+  background-color: #143624;
+  color: #86efac;
+}
+
+[data-theme='dark'] .inquiry-live-count-pill.is-low,
+[data-theme='dark'] .inquiry-mode-pill.is-manual,
+[data-theme='dark'] .inquiry-override-tag {
+  background-color: #36250b;
+  color: #fcd34d;
+}
+
+[data-theme='dark'] .inquiry-live-count-pill.is-out {
+  background-color: #381418;
+  color: #fca5a5;
+}
+
+[data-theme='dark'] .inquiry-multi-med-row {
+  background-color: rgba(15, 29, 22, 0.78);
+  border-color: #28563c;
+}
+
+[data-theme='dark'] .inquiry-multi-med-thumb {
+  background-color: #edf3ee;
+  border-color: #28563c;
+}
+
+[data-theme='dark'] .inquiry-multi-med-title {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .inquiry-med-chip {
+  background-color: rgba(20, 42, 30, 0.9);
+  border-color: #2c5b41;
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inquiry-med-chip.is-price {
+  background-color: #133925;
+  border-color: #2f7750;
+  color: #86efac;
+}
+
+[data-theme='dark'] .inquiry-manual-select-panel {
+  background-color: rgba(21, 19, 43, 0.8);
+  border-color: #3a346b;
+}
+
+[data-theme='dark'] .inquiry-manual-select-title {
+  color: #ddd6fe;
+}
+
+[data-theme='dark'] .inquiry-manual-row {
+  background-color: var(--pa-surface);
+  border-color: #352f61;
+}
+
+[data-theme='dark'] .inquiry-choice-pill {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .inquiry-manual-empty {
+  background-color: var(--pa-surface-soft);
+}
+
+[data-theme='dark'] .inquiry-stock-changed-alert {
+  background-color: #2f210b;
+  border-color: #6b4b16;
+  color: #fcd34d;
+}
+
+[data-theme='dark'] .inquiry-sync-toggle {
+  background-color: rgba(20, 18, 41, 0.78);
+  border-color: #3e3774;
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .medicine-card--interactive:hover {
+  border-color: #3a8b64;
+}
+
+[data-theme='dark'] .med-full-back-btn {
+  background-color: #183d2a;
+  border-color: #34a06c;
+  color: #ecfdf5;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme='dark'] .med-full-back-btn:hover:not(:disabled) {
+  background-color: #216143;
+  border-color: #4ade80;
+  color: #ffffff;
+}
+
+/* Medicine Discount Badges & Pricing */
+[data-theme='dark'] .medicine-card-discount-pill {
+  background: linear-gradient(135deg, #16a34a 0%, #15803d 100%);
+  color: #ecfdf5;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme='dark'] .medicine-card-mrp-strike,
+[data-theme='dark'] .med-full-price-mrp {
+  color: var(--pa-text-muted);
+}
+
+[data-theme='dark'] .med-full-price-box {
+  background: linear-gradient(135deg, #12291d 0%, #173525 100%);
+  border-color: #28563c;
+}
+
+[data-theme='dark'] .med-full-price-label {
+  color: #9ec8ae;
+}
+
+[data-theme='dark'] .med-full-price-amount {
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .med-full-price-unit {
+  color: #a7f3d0;
+}
+
+[data-theme='dark'] .med-full-updated-pill {
+  background-color: #162e22;
+  border-color: #2c5940;
+  color: #a7d7ba;
+}
+
+[data-theme='dark'] .med-full-discount-chip,
+[data-theme='dark'] .med-form-discount-preview {
+  background-color: #143a27;
+  border-color: #2c6f4b;
+  color: #86efac;
+}
+
+[data-theme='dark'] .expiry-filter-pill.tone-discount:not(.is-active) {
+  background-color: #132a1e;
+  border-color: #28563c;
+  color: #86efac;
+}
+
+[data-theme='dark'] .expiry-filter-pill.is-active.tone-discount {
+  background-color: #15803d;
+  border-color: #22c55e;
+  color: #ffffff;
+}
+
+/* Sales History & Analytics Module Dark Theme */
+[data-theme='dark'] .sale-card {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .sale-card:hover {
+  border-color: #3a8b64;
+}
+
+[data-theme='dark'] .sale-card-farmer,
+[data-theme='dark'] .sale-card-item-name,
+[data-theme='dark'] .sale-line-name,
+[data-theme='dark'] .sale-line-total {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .sale-card-id,
+[data-theme='dark'] .sale-card-item-sub,
+[data-theme='dark'] .sale-line-meta {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .sale-card-item-box,
+[data-theme='dark'] .sale-line-row,
+[data-theme='dark'] .sale-detail-note {
+  background-color: var(--pa-surface-soft);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .sale-card-footer {
+  border-top-color: var(--pa-border-subtle);
+}
+
+[data-theme='dark'] .sale-source-pill.is-prescription {
+  background-color: #1e254d;
+  color: #c7d2fe;
+}
+
+[data-theme='dark'] .sale-source-pill.is-inquiry {
+  background-color: #123632;
+  color: #99f6e4;
+}
+
+[data-theme='dark'] .sale-payment-pill.is-paid {
+  background-color: var(--status-instock-bg);
+  color: var(--status-instock-fg);
+}
+
+[data-theme='dark'] .sale-totals-box {
+  background: linear-gradient(135deg, #12291d 0%, #173525 100%);
+  border-color: #28563c;
+}
+
+[data-theme='dark'] .sale-total-row.is-discount {
+  color: #86efac;
+}
+
+[data-theme='dark'] .sale-total-row.is-grand {
+  border-top-color: #2b5940;
+  color: #ecfdf5;
+}
+
+/* Auth Portal & Verification Gate Dark Theme */
+[data-theme='dark'] .auth-portal-shell {
+  background-color: var(--pa-bg-page);
+}
+
+[data-theme='dark'] .auth-portal-topbar {
+  background-color: var(--pa-surface);
+  border-bottom-color: var(--pa-border);
+}
+
+[data-theme='dark'] .auth-brand-title,
+[data-theme='dark'] .auth-card-title,
+[data-theme='dark'] .gate-title {
+  color: var(--pa-text-main);
+}
+
+[data-theme='dark'] .auth-card-centered,
+[data-theme='dark'] .auth-doc-card {
+  background-color: var(--pa-surface);
+  border-color: var(--pa-border);
+}
+
+[data-theme='dark'] .auth-mode-tabs {
+  background-color: var(--pa-surface-muted);
+}
+
+[data-theme='dark'] .auth-mode-tab {
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .auth-mode-tab.is-active {
+  background-color: #214e38;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .auth-step-pill {
+  background-color: var(--pa-surface-muted);
+  border-color: var(--pa-border);
+  color: var(--pa-text-secondary);
+}
+
+[data-theme='dark'] .auth-step-pill.is-active {
+  background-color: #193827;
+  border-color: #348a62;
+  color: #ecfdf5;
+}
+
+[data-theme='dark'] .auth-step-pill.is-done {
+  background-color: #123322;
+  border-color: #2c6e4b;
+  color: #86efac;
+}
+
+[data-theme='dark'] .auth-doc-card.is-verified {
+  background-color: #12291d;
+  border-color: #2c6e4b;
+}
+
+[data-theme='dark'] .auth-doc-card.is-error {
+  background-color: #2a1414;
+  border-color: #7f1d1d;
+}
+
+[data-theme='dark'] .auth-doc-verified-meta,
+[data-theme='dark'] .auth-inline-link {
+  color: #86efac;
+}

@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "689826515844",
+    "project_id": "pashuarogya-6f424",
+    "storage_bucket": "pashuarogya-6f424.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:689826515844:android:607b99152e5ceed92d6bd1",
+        "android_client_info": {
+          "package_name": "com.example.pashuarogya_mobile_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "689826515844-ugs14n5rtf719dmdmj82tp2un7sp94vq.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.pashuarogya_mobile_app",
+            "certificate_hash": "06a450761465ced9eeab30d6253b9e77eefd617a"
+          }
+        },
+        {
+          "client_id": "689826515844-i57eqs1s78usqb3nsi2snvknt85vcou8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAHuPMleugb2vTiqg5DoDL5dv2Qr5_J9Ac"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "689826515844-i57eqs1s78usqb3nsi2snvknt85vcou8.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

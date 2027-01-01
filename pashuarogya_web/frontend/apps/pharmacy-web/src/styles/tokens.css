@@ -1,0 +1,155 @@
+:root {
+  color-scheme: light;
+
+  /* PashuArogya Brand Palette */
+  --pa-forest: #123324;
+  --pa-primary: #1b4332;
+  --pa-secondary: #2d6a4f;
+  --pa-forest-ink: #123324;
+  --pa-primary-ink: #1b4332;
+  --pa-secondary-ink: #2d6a4f;
+  --pa-emerald-active: #2e8b5e;
+  --pa-emerald-bright: #34a06c;
+  --pa-soft-green: #d8f3dc;
+  --pa-mint-subtle: #eaf6ee;
+  --pa-bg-page: #fbfdfb;
+  --pa-surface: #ffffff;
+  --pa-surface-soft: #fafdfa;
+  --pa-surface-muted: #f4f8f5;
+  --pa-surface-tint: #f5fbf7;
+  --pa-text-main: #13271d;
+  --pa-text-secondary: #2b4436;
+  --pa-text-muted: #415c4d;
+  --pa-border: #e2ebe4;
+  --pa-border-subtle: #edf3ee;
+
+  /* KPI Card Tokens */
+  --kpi-total-bg: #d8f3dc;
+  --kpi-total-icon-bg: #ade2b8;
+  --kpi-total-fg: #123324;
+  --kpi-total-border: #c1e8c9;
+
+  --kpi-instock-bg: #d8f3f0;
+  --kpi-instock-icon-bg: #ace0da;
+  --kpi-instock-fg: #0f4c46;
+  --kpi-instock-border: #bde8e3;
+
+  --kpi-lowstock-bg: #fff0d5;
+  --kpi-lowstock-icon-bg: #fcdba1;
+  --kpi-lowstock-fg: #7c4a03;
+  --kpi-lowstock-border: #fae1b4;
+
+  --kpi-outstock-bg: #fee2e2;
+  --kpi-outstock-icon-bg: #fecaca;
+  --kpi-outstock-fg: #991b1b;
+  --kpi-outstock-border: #fecdd3;
+
+  --kpi-inquiry-bg: #e6e8ff;
+  --kpi-inquiry-icon-bg: #c6cbfc;
+  --kpi-inquiry-fg: #252b6b;
+  --kpi-inquiry-border: #d2d6fb;
+
+  /* Semantic Status Tokens */
+  --status-instock-bg: #dcfce7;
+  --status-instock-fg: #166534;
+  --status-instock-dot: #1f8a4c;
+
+  --status-lowstock-bg: #fef3c7;
+  --status-lowstock-fg: #92400e;
+  --status-lowstock-dot: #d97706;
+
+  --status-outstock-bg: #fee2e2;
+  --status-outstock-fg: #991b1b;
+  --status-outstock-dot: #dc2626;
+
+  --status-unknown-bg: #f1f5f9;
+  --status-unknown-fg: #475569;
+  --status-unknown-dot: #64748b;
+
+  /* Elevation & Shape */
+  --shadow-card: 0 2px 10px rgba(18, 51, 36, 0.045);
+  --shadow-card-hover: 0 6px 18px rgba(18, 51, 36, 0.08);
+  --shadow-dropdown: 0 10px 28px rgba(18, 51, 36, 0.12);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-pill: 9999px;
+
+  /* Layout */
+  --sidebar-width: 256px;
+  --topbar-height: 70px;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto,
+    'Helvetica Neue', Arial, sans-serif;
+}
+
+[data-theme='dark'] {
+  color-scheme: dark;
+
+  --pa-forest: #0a1710;
+  --pa-primary: #216143;
+  --pa-secondary: #348a62;
+  --pa-forest-ink: #eaf7ef;
+  --pa-primary-ink: #86efac;
+  --pa-secondary-ink: #6ee7b7;
+  --pa-emerald-active: #2e8b5e;
+  --pa-emerald-bright: #4ade80;
+  --pa-soft-green: #183726;
+  --pa-mint-subtle: #163022;
+  --pa-bg-page: #0a120e;
+  --pa-surface: #111d17;
+  --pa-surface-soft: #15231b;
+  --pa-surface-muted: #18281f;
+  --pa-surface-tint: #16291e;
+  --pa-text-main: #edf7f0;
+  --pa-text-secondary: #c1d6c9;
+  --pa-text-muted: #93ad9e;
+  --pa-border: #253d30;
+  --pa-border-subtle: #1c3025;
+
+  /* Dark KPI Card Tokens */
+  --kpi-total-bg: #12291d;
+  --kpi-total-icon-bg: #1e4b34;
+  --kpi-total-fg: #e5f7eb;
+  --kpi-total-border: #254f39;
+
+  --kpi-instock-bg: #102826;
+  --kpi-instock-icon-bg: #194844;
+  --kpi-instock-fg: #dcfbf6;
+  --kpi-instock-border: #215450;
+
+  --kpi-lowstock-bg: #292010;
+  --kpi-lowstock-icon-bg: #4a3717;
+  --kpi-lowstock-fg: #fde68a;
+  --kpi-lowstock-border: #523e1b;
+
+  --kpi-outstock-bg: #2c1518;
+  --kpi-outstock-icon-bg: #522026;
+  --kpi-outstock-fg: #fecaca;
+  --kpi-outstock-border: #5c242b;
+
+  --kpi-inquiry-bg: #191d36;
+  --kpi-inquiry-icon-bg: #2a3161;
+  --kpi-inquiry-fg: #e0e7ff;
+  --kpi-inquiry-border: #303970;
+
+  /* Dark Semantic Status Tokens */
+  --status-instock-bg: #133321;
+  --status-instock-fg: #86efac;
+  --status-instock-dot: #4ade80;
+
+  --status-lowstock-bg: #36270e;
+  --status-lowstock-fg: #fcd34d;
+  --status-lowstock-dot: #fbbf24;
+
+  --status-outstock-bg: #3b171b;
+  --status-outstock-fg: #fca5a5;
+  --status-outstock-dot: #f87171;
+
+  --status-unknown-bg: #1e293b;
+  --status-unknown-fg: #cbd5e1;
+  --status-unknown-dot: #94a3b8;
+
+  --shadow-card: 0 4px 16px rgba(0, 0, 0, 0.34);
+  --shadow-card-hover: 0 10px 26px rgba(0, 0, 0, 0.48);
+  --shadow-dropdown: 0 14px 36px rgba(0, 0, 0, 0.56);
+}
